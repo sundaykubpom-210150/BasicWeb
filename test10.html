@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Form Tag/block tag -->
+     <!-- Form คิือ สิ่งที่ให้ผู้ใช้ป้อน ผู้ใช้เลือก ผู้ใช้กด/คลิก -->
+     <h1>แบบฟอร์ม</h1>
+     <hr>
+     <form action="ที่รับข้อมูลจากฟอร์มไปทำงาน" method="วิธีส่งข้อมูล POST/GET/PUT/PATCH/DELETE">
+        <label for="fullname">ชื่อ-สกุล</label>
+        <input type="text" name="fullname" id="">
+        <br><br>
+        <label for="age">อายุ</label>
+        <input type="number" name="age" id="">
+        <br><br>
+        <label for="pword">รหัสผ่าน</label>
+        <input type="password" name="" id="">
+        <br><br>
+        <label for="emai">อีเมล์</label>
+        <input type="email" name="email" id="">
+        <br><br>
+        <label for="note">หมายเหตุ</label>
+        <textarea name="note" id="" rows="5" cols="20"></textarea>
+        <br><br>
+        <!-- เลือกได้แค่ 1 และต้องเลือก -->
+         <label for="gender">เพศ</label>
+         <input type="radio" name="gender" id="">ชาย
+         <input type="radio" name="gender" id="">หญิง
+         <input type="radio" name="gender" id="">LGBTQ+
+         <br><br>
+         <label for="major">สาขาวิชา</label>
+         <select name="major" id="">
+            <option value="DTI">DTI....</option>
+            <option value="IoT">IoT....</option>
+            <option value="DM">DM....</option>
+            <option value="ACC">ACC....</option>
+         </select>
+         <br /><br />
+         <!-- เลือกได้มากกว่า 1 -->
+          <label for="food">อาหารที่ชอบ</label>
+          <input type="checkbox" name="food1" id="KFC">KFC
+          <input type="checkbox" name="food2" id="Pizza">Pizza
+          <input type="checkbox" name="food3" id="MK">MK
+          <input type="checkbox" name="food4" id="ไก่ย่าง">ไก่ย่าง
+     </form>
+</body>
+</html>
